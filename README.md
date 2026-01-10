@@ -1,4 +1,4 @@
-Backend for Arsenal Coding Editor
+Backend for Arsenal Coding Editor -- Currently Offline
 
 Code editor made for you - responses tailored to your past work. More visibility and accurate answers.
 
